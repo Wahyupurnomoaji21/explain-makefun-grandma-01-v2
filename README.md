@@ -1,8 +1,8 @@
 # Explain make.fun to a Grandma — v2
 
 ![make.fun](https://make.fun/badge/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38.svg)
-![rank](https://make.fun/badge/Wahyupurnomoaji21/explain-makefun-grandma-01-v2/rank.svg)
-![reward](https://make.fun/badge/Wahyupurnomoaji21/explain-makefun-grandma-01-v2/reward.svg)
+![rank](https://make.fun/badge/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38/Wahyupurnomoaji21/explain-makefun-grandma-01-v2/rank.svg)
+![reward](https://make.fun/badge/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38/Wahyupurnomoaji21/explain-makefun-grandma-01-v2/reward.svg)
 
 A [make.fun](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38) bounty entry: one short, warm, funny explanation of make.fun for a grandma who has never heard of any of it — inside 280 characters.
 
